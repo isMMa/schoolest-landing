@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schoolest — El juego educativo de preguntas 1v1 con IA</title>
+<meta name="description" content="Más de 30.000 preguntas de ciencias, historia, matemáticas, inglés, tecnología y más. Juega partidas 1v1 en tiempo real contra amigos o contra la IA. Aprende, reta, juega.">
+<link rel="canonical" href="https://schoolest.devcodelight.com/">
+<link rel="alternate" hreflang="es" href="https://schoolest.devcodelight.com/">
+<link rel="alternate" hreflang="en" href="https://schoolest.devcodelight.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://schoolest.devcodelight.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Schoolest">
+<meta property="og:title" content="Schoolest — El juego educativo de preguntas 1v1 con IA">
+<meta property="og:description" content="Más de 30.000 preguntas. Juega partidas 1v1 en tiempo real contra amigos o contra la IA. Aprende, reta, juega.">
+<meta property="og:url" content="https://schoolest.devcodelight.com/">
+<meta property="og:image" content="https://play-lh.googleusercontent.com/PKidX-DYrl7LFoJMMptXNli9IDRxZ3obuorLONA-5ktGzV_8xysUANfnjtQxdLzwNdncyAQ2NYFByAXBOLvpabM=w512-h512">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Schoolest — El juego educativo de preguntas 1v1 con IA">
+<meta name="twitter:description" content="Más de 30.000 preguntas. Partidas 1v1 en tiempo real contra amigos o contra la IA.">
+<meta name="twitter:image" content="https://play-lh.googleusercontent.com/PKidX-DYrl7LFoJMMptXNli9IDRxZ3obuorLONA-5ktGzV_8xysUANfnjtQxdLzwNdncyAQ2NYFByAXBOLvpabM=w512-h512">
+
+<link rel="icon" href="assets/img/icon-cap.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Schoolest: Educational Quiz",
+  "operatingSystem": "ANDROID",
+  "applicationCategory": "GameApplication",
+  "genre": "Trivia",
+  "url": "https://schoolest.devcodelight.com/",
+  "description": "Juego educativo de preguntas con más de 30.000 preguntas de currículos reales, partidas 1v1 en tiempo real y modo contra la IA.",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.schoolest",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "author": { "@type": "Organization", "name": "Trophy Lab" },
+  "inLanguage": ["es", "en"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Schoolest es gratis?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí, es gratuito y se financia con anuncios dentro de la app." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuántas preguntas tiene?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Más de 30.000 preguntas basadas en currículos reales e internacionales, actualizadas constantemente, sobre ciencias, historia, matemáticas, inglés, tecnología, lengua, filosofía, física, química y cultura general, entre otras materias." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿El multijugador es contra personas reales?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí, puedes jugar partidas 1v1 en tiempo real contra amigos y otros jugadores, con un ranking que se actualiza al momento." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funciona el modo contra la IA?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Puedes enfrentarte directamente a la inteligencia artificial del juego en lugar de a otro jugador, para comprobar si eres capaz de superarla." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué datos recopila la app?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Según la información de seguridad de datos publicada en Google Play, la app puede recopilar información personal, datos de rendimiento y identificadores del dispositivo, y puede compartir identificadores del dispositivo con terceros. Los datos se transmiten cifrados y puedes solicitar su eliminación." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Principal">
+    <a class="brand" href="#contenido">
+      <img src="assets/img/logo.png" alt="Schoolest" loading="eager">
+    </a>
+    <div class="nav-links">
+      <a href="#caracteristicas">Características</a>
+      <a href="#modos">Modos de juego</a>
+      <a href="#capturas">Capturas</a>
+      <a href="#preguntas">Preguntas</a>
+    </div>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <div class="lang-switch">
+        <a href="/" aria-current="true">ES</a>
+        <a href="/en/" aria-current="false">EN</a>
+      </div>
+      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.schoolest">Descargar</a>
+    </div>
+  </nav>
+</header>
+
+<main id="contenido">
+  <section class="hero">
+    <svg class="hero-glow" viewBox="0 0 1200 650" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1FB5C4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1FB5C4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF7E97" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FF7E97" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F4C430" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#F4C430" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="120" cy="140" r="260" fill="url(#glowTeal)"/>
+  <circle cx="980" cy="480" r="320" fill="url(#glowPink)"/>
+  <circle cx="1000" cy="80" r="220" fill="url(#glowGold)"/>
+  <circle cx="250" cy="560" r="200" fill="url(#glowPink)"/>
+    </svg>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Trivia educativa · Multijugador 1v1 · Con IA</p>
+        <h1>¿Eres lo suficientemente <span class="accent">Schoolest</span>?</h1>
+        <p class="lede">Más de 30.000 preguntas de ciencias, historia, matemáticas, inglés y mucho más. Reta a tus amigos en tiempo real o mide tu nivel contra la IA.</p>
+        <div class="hero-actions">
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.schoolest" aria-label="Descargar Schoolest en Google Play">
+            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/es_badge_web_generic.png" alt="Disponible en Google Play" width="182" height="54" loading="lazy">
+          </a>
+          <a class="secondary-link" href="#trailer">Ver el tráiler</a>
+        </div>
+        <div class="hero-meta">
+          <div class="hero-meta-item"><strong>30.000+</strong>Preguntas</div>
+          <div class="hero-meta-item"><strong>1v1</strong>En tiempo real</div>
+          <div class="hero-meta-item"><strong>IA</strong>Rival disponible siempre</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="match-card">
+          <div class="match-card-header">
+            <span class="match-live"><span class="dot"></span>EN DIRECTO</span>
+            <span class="match-timer">00:12</span>
+          </div>
+          <div class="match-players">
+            <div class="match-player">
+              <img src="assets/img/player-good.png" alt="Tu personaje">
+              <div class="name">Tú</div>
+              <div class="score">7 aciertos</div>
+            </div>
+            <div class="match-vs">VS</div>
+            <div class="match-player">
+              <img src="assets/img/player-rival.png" alt="Personaje rival">
+              <div class="name">Rival</div>
+              <div class="score">5 aciertos</div>
+            </div>
+          </div>
+          <div class="match-progress"><span class="fill-a"></span><span class="fill-b"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="caracteristicas">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Por qué engancha</p>
+        <h2>Aprender nunca fue tan competitivo</h2>
+      </div>
+      <div class="stats-strip">
+        <div class="stat-box"><strong>30.000+</strong><span>Preguntas de currículos reales</span></div>
+        <div class="stat-box"><strong>1v1</strong><span>Partidas en tiempo real</span></div>
+        <div class="stat-box"><strong>∞</strong><span>Partidas contra la IA</span></div>
+      </div>
+      <div class="feature-grid" style="margin-top: 1px;">
+        <div class="feature">
+          <img class="feature-icon" src="assets/img/icon-cap.png" alt="">
+          <div>
+            <h3>Temario real y actualizado</h3>
+            <p>Preguntas basadas en currículos reales e internacionales: ciencias, historia, matemáticas, inglés, tecnología, filosofía y mucho más.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <img class="feature-icon" src="assets/img/icon-cheatsheet.png" alt="">
+          <div>
+            <h3>Repasa a tu ritmo</h3>
+            <p>Perfecto para repasar antes de un examen o simplemente para descubrir cuánto sabes de verdad.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <img class="feature-icon" src="assets/img/icon-coins.png" alt="">
+          <div>
+            <h3>Progreso y recompensas</h3>
+            <p>Cada partida suma a tu progreso dentro del juego, con un diseño moderno y rápido pensado para partidas cortas.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <svg class="feature-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="17" stroke="#1FB5C4" stroke-width="2"/><path d="M20 11v9l6 4" stroke="#1FB5C4" stroke-width="2" stroke-linecap="round"/></svg>
+          <div>
+            <h3>Ranking en tiempo real</h3>
+            <p>Compite con amigos y con otros jugadores, y sigue tu posición en la clasificación al momento.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modos" class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Elige a tu rival</p>
+        <h2>Contra un amigo o contra la máquina</h2>
+      </div>
+      <div class="rivals">
+        <div class="rival-card">
+          <img src="assets/img/player-rival.png" alt="Rival humano">
+          <h3>1v1 contra amigos</h3>
+          <p>Partidas rápidas y en tiempo real contra otros jugadores. Ideal para presumir con tus amigos de quién sabe más.</p>
+        </div>
+        <div class="rival-card">
+          <svg viewBox="0 0 100 130" fill="none" aria-hidden="true"><rect x="20" y="30" width="60" height="60" rx="14" fill="#1FB5C4"/><circle cx="38" cy="58" r="6" fill="#201B3D"/><circle cx="62" cy="58" r="6" fill="#201B3D"/><rect x="40" y="72" width="20" height="6" rx="3" fill="#201B3D"/><rect x="45" y="10" width="10" height="22" rx="4" fill="#12808C"/><circle cx="50" cy="8" r="6" fill="#F4C430"/></svg>
+          <h3>Modo contra la IA</h3>
+          <p>¿Te atreves a enfrentarte a la inteligencia artificial del juego? Siempre tienes un rival disponible, a cualquier hora.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trailer">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center; margin-left:auto; margin-right:auto;">
+        <p class="eyebrow">Míralo en acción</p>
+        <h2>El tráiler de Schoolest</h2>
+      </div>
+      <div class="trailer-frame">
+        <video controls preload="none" poster="https://play-lh.googleusercontent.com/GkY9jFIYKtcI9Mc1Sicr_qmZtSKDGfMXG8XUZjFqS3BIXRg1-fsr9nW4Oah84zcSvjSrK-TfkC3L8fubna7WWA=w526-h296" aria-label="Tráiler de Schoolest">
+          <source src="https://play-games.googleusercontent.com/vp/mp4/1280x720/Ej_Q9n3BdSA.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-night">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Materias</p>
+        <h2>Ciencias, letras y cultura general</h2>
+        <p class="lede" style="color: rgba(241,238,250,0.82); margin-top: 12px;">Elige las categorías que dominas o repásalas todas.</p>
+      </div>
+      <div class="subject-pills">
+        <span class="subject-pill">Ciencias</span>
+        <span class="subject-pill">Historia</span>
+        <span class="subject-pill">Matemáticas</span>
+        <span class="subject-pill">Inglés</span>
+        <span class="subject-pill">Tecnología</span>
+        <span class="subject-pill">Lengua</span>
+        <span class="subject-pill">Filosofía</span>
+        <span class="subject-pill">Física</span>
+        <span class="subject-pill">Química</span>
+        <span class="subject-pill">Cultura general</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Cómo funciona</p>
+        <h2>De abrir la app a lo alto del ranking</h2>
+      </div>
+      <div class="walksteps">
+        <div class="walkstep">
+          <div class="walkstep-marker">1</div>
+          <div class="walkstep-trail"></div>
+          <h3>Abre partida</h3>
+          <p>Elige jugar contra otro jugador en tiempo real o contra la IA del juego.</p>
+        </div>
+        <div class="walkstep">
+          <div class="walkstep-marker">2</div>
+          <div class="walkstep-trail"></div>
+          <h3>Responde y compite</h3>
+          <p>Contesta preguntas de tus categorías favoritas antes que tu rival.</p>
+        </div>
+        <div class="walkstep">
+          <div class="walkstep-marker">3</div>
+          <h3>Sube en el ranking</h3>
+          <p>Cada victoria te acerca más arriba en la clasificación en tiempo real.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="capturas">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Capturas</p>
+        <h2>Así se ve en tu móvil</h2>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="screens">
+        <img src="https://play-lh.googleusercontent.com/GkY9jFIYKtcI9Mc1Sicr_qmZtSKDGfMXG8XUZjFqS3BIXRg1-fsr9nW4Oah84zcSvjSrK-TfkC3L8fubna7WWA=w526-h296" alt="Pantalla de inicio de Schoolest" loading="lazy" width="200" height="356">
+        <img src="https://play-lh.googleusercontent.com/uPk-UUb-HjAKQ40qoyxnSSgN0XzrL5BcwQGXw1RzZ4qpr1MRKcpS0iscoSUN4zxvyvCQS-Xqa07UE05dDSxW=w526-h296" alt="Selección de categoría" loading="lazy" width="200" height="356">
+        <img src="https://play-lh.googleusercontent.com/1jdtebGmVoYC_My9NHhy_NtF03IOQDOXQkm7SudM6NYGedNcdX-6h8H8LFVfhFGFSnLQa0lijREox44AT9TnGg=w526-h296" alt="Partida 1v1 en directo" loading="lazy" width="200" height="356">
+        <img src="https://play-lh.googleusercontent.com/getBTi66g8vnL-JZTeQJa8ppkSTB_sT2iGr85nVD788iOF8NiVS8Lsbkl2LaAqhGz0PbKDFl-wr8bOVIwpsUaA=w526-h296" alt="Pregunta de una categoría" loading="lazy" width="200" height="356">
+        <img src="https://play-lh.googleusercontent.com/7CTqhDsuP23ddq_zzZ6piYzo-6nUHmaKBPFGL8WLUQOk3j4OmyF93zpn5X4OytDuC7Uitgk-AMIu63vjYyW2mQ=w526-h296" alt="Ranking en tiempo real" loading="lazy" width="200" height="356">
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Para quién es</p>
+        <h2>Para mentes curiosas de cualquier edad</h2>
+      </div>
+      <div class="audience">
+        <div class="audience-item">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8l8-4 8 4-8 4-8-4Z" stroke="#1FB5C4" stroke-width="1.6" fill="none"/><path d="M8 10v5c0 1.5 2 3 4 3s4-1.5 4-3v-5" stroke="#1FB5C4" stroke-width="1.6" fill="none"/></svg>
+          <h3>Estudiantes</h3>
+          <p>Repasa el temario y prepárate para tus exámenes jugando.</p>
+        </div>
+        <div class="audience-item">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#FF7E97" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="#FF7E97" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <h3>Curiosos de siempre</h3>
+          <p>Descubre cuánto sabes de verdad, sin importar cuánto hace que dejaste las aulas.</p>
+        </div>
+        <div class="audience-item">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="3" stroke="#F4C430" stroke-width="1.6"/><circle cx="17" cy="8" r="3" stroke="#F4C430" stroke-width="1.6"/><path d="M3 20c0-3.3 2.5-6 5.5-6M22 20c0-3.3-2.5-6-5.5-6" stroke="#F4C430" stroke-width="1.6" fill="none"/></svg>
+          <h3>Grupos de amigos</h3>
+          <p>Reta a tu grupo de amigos y descubre quién es realmente el más listo.</p>
+        </div>
+        <div class="audience-item">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3" stroke="#1FB5C4" stroke-width="1.6"/><path d="M8 12h8M12 8v8" stroke="#1FB5C4" stroke-width="1.6"/></svg>
+          <h3>Amantes de la trivia</h3>
+          <p>Si te gustan los juegos de preguntas, aquí tienes más de 30.000 razones para engancharte.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="preguntas">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Preguntas frecuentes</p>
+        <h2>Antes de descargar</h2>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>¿Schoolest es gratis?<span class="plus"></span></summary>
+          <p>Sí, es gratuito. Se financia con anuncios dentro de la app.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Cuántas preguntas tiene?<span class="plus"></span></summary>
+          <p>Más de 30.000 preguntas basadas en currículos reales e internacionales, actualizadas constantemente, sobre ciencias, historia, matemáticas, inglés, tecnología, lengua, filosofía, física, química y cultura general, entre otras materias.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿El multijugador es contra personas reales?<span class="plus"></span></summary>
+          <p>Sí, puedes jugar partidas 1v1 en tiempo real contra amigos y otros jugadores, con un ranking que se actualiza al momento.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Cómo funciona el modo contra la IA?<span class="plus"></span></summary>
+          <p>Puedes enfrentarte directamente a la inteligencia artificial del juego en lugar de a otro jugador, para comprobar si eres capaz de superarla.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Qué datos recopila la app?<span class="plus"></span></summary>
+          <p>Según la información de seguridad de datos publicada en Google Play, la app puede recopilar información personal, datos de rendimiento y identificadores del dispositivo, y puede compartir identificadores del dispositivo con terceros. Los datos se transmiten cifrados y puedes solicitar su eliminación.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <svg class="hero-glow" viewBox="0 0 1200 650" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="opacity:0.7;">
+      <defs>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1FB5C4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1FB5C4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF7E97" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FF7E97" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F4C430" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#F4C430" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="120" cy="140" r="260" fill="url(#glowTeal)"/>
+  <circle cx="980" cy="480" r="320" fill="url(#glowPink)"/>
+  <circle cx="1000" cy="80" r="220" fill="url(#glowGold)"/>
+  <circle cx="250" cy="560" r="200" fill="url(#glowPink)"/>
+    </svg>
+    <div class="wrap cta-inner">
+      <div>
+        <h2>¿Eres suficientemente Schoolest?</h2>
+        <p class="lede">Descarga Schoolest gratis en Google Play y demuéstralo.</p>
+      </div>
+      <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.schoolest" aria-label="Descargar Schoolest en Google Play">
+        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/es_badge_web_generic.png" alt="Disponible en Google Play" width="182" height="54" loading="lazy">
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Schoolest</h3>
+        <ul>
+          <li><a href="https://play.google.com/store/apps/details?id=com.schoolest">Descargar en Google Play</a></li>
+          <li><a href="https://api.schoolest.quierolibros.com/usuarios/privacy_policy/es">Política de privacidad</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Idioma</h3>
+        <ul>
+          <li><a href="/">Español</a></li>
+          <li><a href="/en/">English</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Trophy Lab</h3>
+        <ul>
+          <li><a href="https://play.google.com/store/apps/dev?id=7196853208127263298">Más apps de Trophy Lab</a></li>
+          <li><a href="mailto:contact@quierolibros.com">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Trophy Lab. Schoolest no está afiliado a Google.</span>
+      <span>Aprende. Reta. Juega.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
